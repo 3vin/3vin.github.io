@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://3vin.github.io/sitemap.xml

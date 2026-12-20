@@ -1,0 +1,44 @@
+[
+  {
+    "company": "BMW IT Hub South Africa",
+    "website": "https://www.bmw.co.za/en/index.html",
+    "asset_url": "https://www.bmw.co.za/content/dam/bmw/common/images/logo-icons/BMW/BMW_Grey-Colour_RGB.svg.asset.1756199978277.svg",
+    "bundled_file": "logos/bmw.png"
+  },
+  {
+    "company": "Investec",
+    "website": "https://www.investec.com/en_za.html",
+    "asset_url": "https://www.investec.com/etc.clientlibs/dotcom/clientlibs/dotcom/common/head/resources/images/touch/favicon-194x194.png",
+    "bundled_file": "logos/investec.png"
+  },
+  {
+    "company": "Derivco",
+    "website": "https://www.derivco.com/",
+    "asset_url": "https://www.derivco.com/wp-content/uploads/2024/11/Derivco-D-icon-dark-500.png",
+    "bundled_file": "logos/derivco.png"
+  },
+  {
+    "company": "Barloworld Limited",
+    "website": "https://barloworld.co.za/index.php",
+    "asset_url": "https://barloworld.co.za/images/favicon.png",
+    "bundled_file": "logos/barloworld.png"
+  },
+  {
+    "company": "Salvage Management and Disposals (Pty) Ltd (SMD)",
+    "website": "https://auctions.smd.co.za/",
+    "asset_url": "https://images.leadconnectorhq.com/image/f_webp/q_80/r_1200/u_https%3A/assets.cdn.filesafe.space/7vorY5ipLurvhU6NTq9H/media/204c7eff-d698-4523-8ef5-51aa3855229d.png",
+    "bundled_file": "logos/smd.png"
+  },
+  {
+    "company": "Microsoft",
+    "website": "https://learn.microsoft.com/en-us/entra/identity-platform/howto-add-branding-in-apps",
+    "asset_url": "https://learn.microsoft.com/en-us/entra/identity-platform/media/howto-add-branding-in-apps/ms-symbollockup_mssymbol_19.svg",
+    "bundled_file": "logos/microsoft.png"
+  },
+  {
+    "company": "BCX",
+    "website": "https://www.bcx.co.za/",
+    "asset_url": "https://www.bcx.co.za/favicon.ico",
+    "bundled_file": "logos/bcx.png"
+  }
+]
